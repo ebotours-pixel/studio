@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Base */
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    /* Egyptian Gold palette */
+    --primary: 46 61% 52%; /* Gold */
+    --primary-foreground: 0 0% 98%;
+    --secondary: 46 30% 92%; /* Sand */
+    --secondary-foreground: 30 30% 20%;
+    --muted: 46 25% 96%; /* Light sand */
+    --muted-foreground: 30 15% 35%;
+    --accent: 28 85% 50%; /* Sunset Orange */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 46 20% 88%;
+    --input: 46 20% 88%;
+    --ring: 46 61% 52%;
+
+    /* Charts */
+    --chart-1: 46 61% 52%; /* Gold */
+    --chart-2: 28 85% 50%; /* Orange */
+    --chart-3: 30 30% 25%; /* Deep brown */
+    --chart-4: 176 48% 46%; /* Nile teal */
+    --chart-5: 46 35% 78%; /* Sand */
+
+    --radius: 0.5rem;
+
+    /* Sidebar */
+    --sidebar-background: 46 30% 95%;
+    --sidebar-foreground: 30 30% 20%;
+    --sidebar-primary: 46 61% 52%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 0 0% 100%;
+    --sidebar-accent-foreground: 30 30% 20%;
+    --sidebar-border: 46 20% 88%;
+    --sidebar-ring: 46 61% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    overflow-x: hidden;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
